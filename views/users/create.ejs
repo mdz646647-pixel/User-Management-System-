@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Create User</title>
+</head>
+<body>
+
+    <h1>Register New User</h1>
+
+    <form action="/users" method="POST">
+
+        <input
+            type="text"
+            name="name"
+            placeholder="Enter Name"
+            required
+        >
+
+        <input
+            type="email"
+            name="email"
+            placeholder="Enter Email"
+            required
+        >
+
+        <input
+            type="number"
+            name="age"
+            placeholder="Enter Age"
+            min="1"
+            required
+        >
+
+        <button type="submit">Create User</button>
+
+    </form>
+
+    <a href="/users">Back to Users</a>
+
+</body>
+</html>
